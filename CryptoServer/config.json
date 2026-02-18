@@ -1,0 +1,11 @@
+{
+  "multicast": {
+    "group": "239.1.1.1",
+    "port": 8001
+  },
+  "symbolsFile": "../crypto_symbols.txt",
+  "defaultSymbols": [
+    "BTC", "ETH", "BNB", "SOL", "XRP",
+    "ADA", "DOGE", "AVAX", "DOT", "LINK"
+  ]
+}

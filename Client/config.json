@@ -1,0 +1,11 @@
+{
+  "chatServer": {
+    "host": "localhost",
+    "port": 8002
+  },
+  "subscriptionServer": {
+    "host": "localhost",
+    "port": 8001
+  },
+  "namesFile": "../client_names.txt"
+}
