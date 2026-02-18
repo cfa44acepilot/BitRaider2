@@ -1,0 +1,48 @@
+# Visual Studio build output
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio local/user files
+.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.db
+
+# Visual Studio cache and temp
+ipch/
+*.aps
+*.cachefile
+*.ilk
+*.log
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.vspscc
+*.vssscc
+
+# Build results
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.exp
+*.iobj
+*.ipdb
